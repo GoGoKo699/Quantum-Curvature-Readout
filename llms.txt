@@ -1,0 +1,13 @@
+# Reading phase curvature without calibrating the slope
+
+Can a row of binary probes measure how quickly the frequency changes when both the starting phase and the initial frequency are unknown?
+
+At n consecutive binary phase probes with unknown offset and slope, the global minimax sine cost for the second phase difference is asymptotic to 1024π²/n⁶.
+
+Scope. Full circle, loss 2−2cos, one parallel exposure per site or fixed-order adaptive use, arbitrary controls and memory. Unit site spacing, growing aperture.
+
+- Read [the overview](README.md) for the physical task.
+- Start with [Why consecutive frequencies matter](science/model.md) for conventions and the first reduction.
+- Use [Filling the curvature spectrum](science/proof.md) for the rest of the derivation.
+- Follow [the study path](learning/README.md) for the educational source and milestones.
+- Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
